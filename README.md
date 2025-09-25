@@ -1,5 +1,3 @@
-# calculator
-calculator
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -229,4 +227,3 @@ calculator
   </script>
 </body>
 </html>
-updated calculator
